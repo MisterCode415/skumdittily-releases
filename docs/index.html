@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skumdittily: record together over the internet, in sync</title>
+<meta name="description" content="Skumdittily is a free desktop app for musicians. Play together over the internet, record a multitrack take where every player lands on the same sample, and get a mix plus lossless stems for your DAW.">
+<meta name="theme-color" content="#120f1f">
+<meta property="og:title" content="Skumdittily: record together, in sync">
+<meta property="og:description" content="Free desktop app for musicians. Jam over the internet and get sample-aligned, lossless multitrack recordings.">
+<meta property="og:type" content="website">
+<!-- PLACEHOLDER: add og:image (1200x630) and og:url once the page has a home. -->
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+:root{
+  --bg:#120f1f; --bg-2:#171329; --panel:#1c1830; --panel-2:#241f3b; --line:#322b52;
+  --text:#ece9f7; --muted:#a49cc6; --accent:#ff8a6b; --accent-2:#d7c8ff; --rec:#ff4d5e; --ok:#67d6a4;
+  --grad:linear-gradient(90deg,#ff7a6b 0%,#ff9b7a 30%,#e8b8e6 65%,#d7c8ff 100%);
+  --radius:18px; --max:1120px;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+code,.mono{font-family:var(--mono)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.muted{color:var(--muted)}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 14px}
+h1,h2,h3{line-height:1.12;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(40px,6.4vw,72px);font-weight:800}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800}
+h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+section{padding:96px 0;position:relative}
+.section-head{max-width:720px;margin-bottom:48px}
+.section-head p.lede{margin-top:16px;font-size:18px;color:var(--muted)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;transition:transform .15s ease,background .15s ease,border-color .15s ease;cursor:pointer}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:#1a1020}
+.btn-primary:hover{background:#ff9d84}
+.btn-ghost{border-color:var(--line);background:rgba(255,255,255,.02)}
+.btn-ghost:hover{border-color:var(--accent-2)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:rgba(18,15,31,.72);border-bottom:1px solid rgba(50,43,82,.6)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.01em}
+.brand img{width:34px;height:34px;border-radius:9px}
+.nav-links{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav-links a{text-decoration:none;color:var(--muted)}
+.nav-links a:hover{color:var(--text)}
+.nav .btn{padding:10px 18px;font-size:15px}
+@media (max-width:820px){.nav-links{display:none}.nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding:88px 0 72px;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto;height:720px;background:radial-gradient(600px 360px at 20% 30%,rgba(255,138,107,.18),transparent 70%),radial-gradient(560px 380px at 85% 10%,rgba(215,200,255,.16),transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative}
+.free-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--muted);margin-bottom:24px;background:rgba(28,24,48,.6)}
+.free-pill b{background:var(--ok);color:#0e2a1d;border-radius:999px;padding:2px 10px;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.hero p.sub{font-size:20px;color:var(--muted);margin:24px 0 34px;max-width:560px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero .fine{margin-top:18px;font-size:14px;color:var(--muted)}
+@media (max-width:920px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:56px}}
+
+/* lanes visual */
+.lanes{background:linear-gradient(180deg,var(--panel),var(--bg-2));border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.02) inset}
+.lanes-top{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.rec-dot{width:10px;height:10px;border-radius:50%;background:var(--rec);box-shadow:0 0 0 0 rgba(255,77,94,.6);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,77,94,.55)}70%{box-shadow:0 0 0 10px rgba(255,77,94,0)}100%{box-shadow:0 0 0 0 rgba(255,77,94,0)}}
+.lanes-top .time{margin-left:auto;font-family:var(--mono);color:var(--text)}
+.lane{display:grid;grid-template-columns:118px 1fr;gap:12px;align-items:center;padding:8px 0;border-top:1px solid rgba(50,43,82,.6)}
+.lane:first-of-type{border-top:0}
+.lane-name{font-size:13px;line-height:1.25}
+.lane-name small{display:block;color:var(--muted);font-size:11.5px}
+.lane-wave{position:relative;height:38px;overflow:hidden;border-radius:8px;background:rgba(18,15,31,.55)}
+.lane-wave canvas{width:100%;height:100%;display:block}
+.playhead{position:absolute;top:6px;bottom:6px;width:2px;background:var(--text);border-radius:2px;opacity:.85;left:62%}
+.lanes-foot{display:flex;justify-content:space-between;margin-top:12px;font-size:12px;color:var(--muted)}
+.lanes-foot .ok{color:var(--ok)}
+
+/* screenshot placeholders */
+.shot{position:relative;border:2px dashed rgba(215,200,255,.35);border-radius:var(--radius);background:repeating-linear-gradient(135deg,rgba(215,200,255,.035) 0 14px,transparent 14px 28px),var(--panel);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:52px 24px 28px;color:var(--muted);min-height:260px}
+.shot .tag{position:absolute;top:12px;left:12px;font:700 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;background:var(--accent-2);color:#1b1533;padding:6px 9px;border-radius:6px;white-space:nowrap}
+.shot strong{color:var(--text);font-size:17px;display:block;margin-bottom:8px}
+.shot p{font-size:14px;max-width:440px}
+.shot .dims{margin-top:10px;font:12px var(--mono);opacity:.75}
+.shot.wide{aspect-ratio:16/10;min-height:0}
+.shot.tall{aspect-ratio:4/3;min-height:0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--panel-2);border:1px solid var(--line);color:var(--accent);font-weight:800;margin-bottom:18px}
+.step p{color:var(--muted);margin-top:10px;font-size:15px}
+.step code{font-size:13px;color:var(--accent-2)}
+@media (max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* sync explainer */
+.sync{background:linear-gradient(180deg,var(--bg),var(--bg-2) 30%,var(--bg))}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:920px){.split{grid-template-columns:1fr}}
+.points{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px}
+.points li{display:grid;grid-template-columns:28px 1fr;gap:14px}
+.points li::before{content:"";width:28px;height:28px;border-radius:8px;background:rgba(255,138,107,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff8a6b' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/15px no-repeat}
+.points b{display:block}
+.points span{color:var(--muted);font-size:15px}
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px}
+.diagram svg{width:100%;height:auto;display:block}
+.diagram .cap{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+.callout{margin-top:26px;padding:18px 20px;border-left:3px solid var(--accent);background:rgba(255,138,107,.06);border-radius:0 12px 12px 0;font-size:15px;color:var(--muted)}
+.callout b{color:var(--text)}
+
+/* features */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:980px){.feat-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.feat-grid{grid-template-columns:1fr}}
+.feat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:border-color .2s ease,transform .2s ease}
+.feat:hover{border-color:#4a3f78;transform:translateY(-2px)}
+.feat .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--panel-2);border:1px solid var(--line);margin-bottom:16px}
+.feat .ico svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.feat p{color:var(--muted);font-size:15px;margin-top:8px}
+.feat .note{display:inline-block;margin-top:12px;font-size:12px;color:var(--accent-2);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
+.gallery .stack{display:grid;gap:18px}
+@media (max-width:860px){.gallery{grid-template-columns:1fr}}
+
+/* output files */
+.files{background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;font-family:var(--mono);font-size:14px}
+.files-head{display:flex;gap:8px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--panel-2);color:var(--muted);font-size:13px}
+.files-head i{width:11px;height:11px;border-radius:50%;background:#3a3360;display:inline-block}
+.file{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:11px 16px;border-top:1px solid rgba(50,43,82,.55)}
+.file:first-of-type{border-top:0}
+.file .sw{width:12px;height:12px;border-radius:3px}
+.file .k{color:var(--muted);font-size:12px;font-family:var(--sans)}
+.file.dir{color:var(--accent-2)}
+.file.indent{padding-left:40px}
+
+/* specs */
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.spec{background:var(--panel);padding:24px}
+.spec .v{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.spec .l{color:var(--muted);font-size:14px;margin-top:4px}
+@media (max-width:860px){.specs{grid-template-columns:repeat(2,1fr)}}
+
+/* faq */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+details summary{cursor:pointer;list-style:none;font-weight:700;font-size:18px;display:flex;justify-content:space-between;gap:16px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";flex:none;color:var(--accent);font-size:24px;line-height:1;transition:transform .2s ease}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;font-size:16px}
+
+/* download */
+.download{text-align:center}
+.dl-card{max-width:860px;margin:0 auto;background:radial-gradient(500px 240px at 50% 0%,rgba(255,138,107,.16),transparent 70%),var(--panel);border:1px solid var(--line);border-radius:28px;padding:56px 32px}
+.dl-card img.appicon{width:88px;height:88px;border-radius:22px;margin:0 auto 22px;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.dl-card p.lede{color:var(--muted);font-size:18px;margin:14px auto 32px;max-width:560px}
+.dl-opts{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:620px;margin:0 auto;text-align:left}
+@media (max-width:620px){.dl-opts{grid-template-columns:1fr}}
+.dl{display:flex;gap:14px;align-items:center;padding:18px;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:rgba(18,15,31,.5);transition:border-color .15s ease,transform .15s ease}
+.dl:hover{border-color:var(--accent);transform:translateY(-1px)}
+.dl svg{width:30px;height:30px;flex:none;fill:var(--text)}
+.dl b{display:block}
+.dl span{font-size:13px;color:var(--muted)}
+.dl-alt{margin-top:18px;font-size:14px;color:var(--muted)}
+.ph-note{display:inline-block;margin-top:22px;font-size:12px;color:#1b1533;background:var(--accent-2);border-radius:6px;padding:4px 10px;font-weight:700;letter-spacing:.04em}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+footer .made a{color:var(--text);font-weight:700;text-decoration:none;border-bottom:1px solid var(--accent)}
+footer .made a:hover{color:var(--accent)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .rec-dot{animation:none}
+  .btn,.feat,.dl{transition:none}
+}
+</style>
+</head>
+<body>
+
+<!--
+  =====================================================================
+  Skumdittily landing page: one self-contained file, no external assets.
+
+  TO FINISH BEFORE LINKING:
+   1. Screenshots: search for "SCREENSHOT PLACEHOLDER". Replace each
+      <div class="shot ..."> block with
+        <img src="data:image/png;base64,..." alt="..." style="border-radius:18px">
+      (or a relative path if you host images next to this file).
+   2. Download links point at the newest release in the public
+      MisterCode415/skumdittily-releases repo (see publish-release.yml).
+   3. LionLeaf link: search for "LIONLEAF_URL".
+  =====================================================================
+-->
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="data:image/png;base64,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" alt="">Skumdittily</a>
+    <div class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#sync">In sync</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn-primary" href="#download">Download free</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="free-pill"><b>Free</b> for macOS and Windows</span>
+      <h1>Play together.<br><span class="grad-text">Land on the same beat.</span></h1>
+      <p class="sub">Skumdittily lets musicians jam over the internet and record a multitrack take where every player's part lines up to the sample. Lossless stems and a finished mix, ready for your DAW.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#download">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+          Download Skumdittily
+        </a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <p class="fine">No accounts. No subscription. No Skumdittily servers in the middle.</p>
+    </div>
+
+    <div class="lanes" aria-hidden="true">
+      <div class="lanes-top"><span class="rec-dot"></span> Recording take 03 <span class="time" id="clock">00:00.000</span></div>
+      <div class="lane"><div class="lane-name">Backing track<small>host</small></div><div class="lane-wave"><canvas data-seed="1" data-color="#d7c8ff"></canvas><span class="playhead"></span></div></div>
+      <div class="lane"><div class="lane-name">Maya · mic<small>direct</small></div><div class="lane-wave"><canvas data-seed="2" data-color="#ff8a6b"></canvas><span class="playhead"></span></div></div>
+      <div class="lane"><div class="lane-name">Theo · system<small>relayed</small></div><div class="lane-wave"><canvas data-seed="3" data-color="#ffad8f"></canvas><span class="playhead"></span></div></div>
+      <div class="lane"><div class="lane-name">Jun · mic<small>direct</small></div><div class="lane-wave"><canvas data-seed="4" data-color="#e8b8e6"></canvas><span class="playhead"></span></div></div>
+      <div class="lanes-foot"><span>48 kHz · 32-bit float · lossless</span><span class="ok">● all lanes aligned</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">How it works</p>
+      <h2>From invite link to finished stems in four steps.</h2>
+      <p class="lede">One person hosts. Everyone else clicks a link. When the host hits record, every player's part is captured on their own machine and gathered back into one take.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Host a session</h3><p>Start a session and, if you like, load a backing track: mp3, AAC, ALAC, FLAC, WAV, OGG, AIFF and more.</p></div>
+      <div class="step reveal"><h3>Share the link</h3><p>Send your bandmates a <code>skumdittily://</code> link. It opens the app and connects them straight to you, even across home routers.</p></div>
+      <div class="step reveal"><h3>Play along</h3><p>Everyone hears the backing track plus every other player, in their own mix without their own signal echoing back.</p></div>
+      <div class="step reveal"><h3>Record the take</h3><p>Each player records losslessly on their own computer. When you stop, the files upload and the host gets a mix and one stem per source.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sync" id="sync">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="eyebrow">The part that matters</p>
+      <h2>Lines up to the sample,<br>whatever the ping.</h2>
+      <p class="lede muted" style="margin-top:16px;font-size:18px">Internet latency is unavoidable. Skumdittily keeps it out of your recording.</p>
+      <ul class="points">
+        <li><div><b>Every note is stamped with what you were hearing</b><span>As you play, each slice of audio is tagged with the exact spot on the session timeline that was coming out of your speakers at that moment.</span></div></li>
+        <li><div><b>Written where it belongs, not when it arrived</b><span>The take is assembled from those tags, so a part that reaches the host 40 ms late still lands on the same sample as everyone else's.</span></div></li>
+        <li><div><b>Calibrated for your mic</b><span>A quick click test measures the delay between your speakers and your microphone, and the app compensates for it on every take.</span></div></li>
+        <li><div><b>Lossless where it counts</b><span>What you hear live is streamed for speed. What ends up in the take is the full-quality file recorded on your own computer.</span></div></li>
+      </ul>
+      <div class="callout"><b>Latency changes the feel, not the recording.</b> A slower connection means you hear your bandmates a little later. It doesn't shift where their parts sit in the take.</div>
+    </div>
+
+    <div class="diagram reveal">
+      <svg viewBox="0 0 420 380" role="img" aria-label="Diagram: three players connect to the host, which mixes and sends each player a mix back">
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#ff8a6b"/><stop offset="1" stop-color="#d7c8ff"/></linearGradient>
+          <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a49cc6"/></marker>
+        </defs>
+        <g stroke="#a49cc6" stroke-width="1.6" stroke-dasharray="5 5" fill="none" marker-end="url(#ar)" marker-start="url(#ar)">
+          <path d="M92 86 L178 160"><animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/></path>
+          <path d="M328 86 L242 160"><animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/></path>
+          <path d="M210 296 L210 232"><animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/></path>
+        </g>
+        <circle cx="210" cy="196" r="50" fill="#241f3b" stroke="url(#g1)" stroke-width="2.5"/>
+        <text x="210" y="190" text-anchor="middle" fill="#ece9f7" font-size="16" font-weight="800" font-family="-apple-system,Segoe UI,sans-serif">Host</text>
+        <text x="210" y="210" text-anchor="middle" fill="#a49cc6" font-size="10" font-family="-apple-system,Segoe UI,sans-serif">mixer + recorder</text>
+        <g font-family="-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#ece9f7" text-anchor="middle">
+          <rect x="22" y="40" width="120" height="46" rx="12" fill="#1c1830" stroke="#322b52"/><text x="82" y="68">Player A</text>
+          <rect x="278" y="40" width="120" height="46" rx="12" fill="#1c1830" stroke="#322b52"/><text x="338" y="68">Player B</text>
+          <rect x="150" y="296" width="120" height="46" rx="12" fill="#1c1830" stroke="#322b52"/><text x="210" y="324">Player C</text>
+        </g>
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#ff8a6b">
+          <text x="70" y="138">their part ↗</text>
+          <text x="282" y="138">↖ mix minus you</text>
+        </g>
+      </svg>
+      <p class="cap">Everyone connects to the host's computer, which mixes the session and sends each player their own mix. No third-party server touches your audio.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Features</p>
+      <h2>Built for musicians who want the take, not the tech.</h2>
+    </div>
+    <div class="feat-grid">
+      <div class="feat reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0"/></svg></div>
+        <h3>Lossless multitrack</h3>
+        <p>Every player records 48 kHz, 32-bit float stereo WAV on their own machine. No compression in the final take.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg></div>
+        <h3>Stream a backing track</h3>
+        <p>The host plays, pauses and seeks a backing track that everyone hears in time. It's saved as its own stem in every take.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div>
+        <h3>Your mix, your way</h3>
+        <p>Each player hears everyone but themselves, with personal volume trims. The host sets the master levels and mutes for the whole session.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <h3>Record your computer, too</h3>
+        <p>Send a mic or interface, the sound of your whole computer, or a single app such as your DAW or a virtual instrument.</p>
+        <span class="note">Computer sound: macOS 14.2+ and Windows</span>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
+        <h3>Join with one link</h3>
+        <p>No accounts and usually no port forwarding: the app finds a direct route between home networks, or relays when it can't, and shows which.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3>Private by design</h3>
+        <p>Connections are encrypted and pinned to the host's key, and only people holding your secret invite link can join. Prefer the same room? Use LAN-only mode.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <h3>Tuned for low delay</h3>
+        <p>Audio travels in tiny 2.5 ms packets using Opus in low-delay mode, or uncompressed PCM. Buffers adapt to your connection, from 5 ms up to 100 ms on shaky Wi-Fi.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+        <h3>See each other</h3>
+        <p>Optional webcam tiles, so you can catch the nod for the last chorus. Video pauses during takes to keep bandwidth for audio.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <h3>Know it's healthy</h3>
+        <p>Live and per-take waveforms, connection stats, dropout counters and plain-language hints when a mic is silent or blocked by privacy settings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="look" style="padding-top:24px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">A look inside</p>
+      <h2>One window for the whole session.</h2>
+    </div>
+    <div class="gallery reveal">
+      <!-- SCREENSHOT PLACEHOLDER 1 -->
+      <div class="shot wide">
+        <span class="tag">Screenshot here</span>
+        <strong>Main session view (host)</strong>
+        <p>The host window during a take: player roster with direct/relayed tags, the backing track transport, the mixer, and live waveforms running.</p>
+        <span class="dims">suggested 1600 × 1000</span>
+      </div>
+      <div class="stack">
+        <!-- SCREENSHOT PLACEHOLDER 2 -->
+        <div class="shot">
+          <span class="tag">Screenshot here</span>
+          <strong>Inviting players</strong>
+          <p>The share panel with the join link and copy button.</p>
+          <span class="dims">suggested 1000 × 640</span>
+        </div>
+        <!-- SCREENSHOT PLACEHOLDER 3 -->
+        <div class="shot">
+          <span class="tag">Screenshot here</span>
+          <strong>Takes list</strong>
+          <p>Finished takes with waveforms and download buttons for the mix and stems.</p>
+          <span class="dims">suggested 1000 × 640</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="output">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="eyebrow">What you walk away with</p>
+      <h2>Drag the stems in.<br>Hit play at 0:00.</h2>
+      <p class="muted" style="margin-top:18px;font-size:18px">Each take is a folder of plain WAV files that all start at the same moment, so they drop straight into Logic, Ableton, Pro Tools, Reaper or any DAW and line up without nudging.</p>
+      <ul class="points">
+        <li><div><b>A finished mix</b><span>The host's balance rendered to <code>mix.wav</code>, sent to every remote player automatically.</span></div></li>
+        <li><div><b>One stem per source</b><span>Every player's mic and computer sound, plus the backing track, each on its own track. Players can download any of them.</span></div></li>
+        <li><div><b>A safety net</b><span>If someone's lossless upload doesn't arrive within 90 seconds, the host keeps the streamed copy of their part so the take is never missing a player.</span></div></li>
+        <li><div><b>Late? Jump in.</b><span>Players who join while a take is rolling are added to it at the right spot.</span></div></li>
+      </ul>
+    </div>
+    <div class="files reveal" aria-label="Example take folder">
+      <div class="files-head"><i></i><i></i><i></i>&nbsp; Recordings / take-03</div>
+      <div class="file dir"><span>▾</span><span>take-03/</span><span class="k"></span></div>
+      <div class="file indent"><span class="sw" style="background:var(--grad)"></span><span>mix.wav</span><span class="k">full mix</span></div>
+      <div class="file indent"><span class="sw" style="background:#d7c8ff"></span><span>source.wav</span><span class="k">backing track</span></div>
+      <div class="file indent"><span class="sw" style="background:#ff8a6b"></span><span>01-Maya-mic.wav</span><span class="k">stem</span></div>
+      <div class="file indent"><span class="sw" style="background:#ffad8f"></span><span>02-Theo-system.wav</span><span class="k">stem</span></div>
+      <div class="file indent"><span class="sw" style="background:#e8b8e6"></span><span>03-Jun-mic.wav</span><span class="k">stem</span></div>
+      <div class="file indent"><span class="sw" style="background:#3a3360"></span><span class="muted">waveform.json</span><span class="k">preview</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:24px">
+  <div class="wrap">
+    <div class="specs reveal">
+      <div class="spec"><div class="v grad-text">48 kHz</div><div class="l">32-bit float stereo takes</div></div>
+      <div class="spec"><div class="v grad-text">2.5 ms</div><div class="l">audio packet size</div></div>
+      <div class="spec"><div class="v grad-text">$0</div><div class="l">no account, no subscription</div></div>
+      <div class="spec"><div class="v grad-text">Rust</div><div class="l">native engine, real-time audio threads</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2>Good questions.</h2>
+    </div>
+    <div class="faq reveal">
+      <details open>
+        <summary>Can we really play in time over the internet?</summary>
+        <p>How tight it feels live depends on the distance and connection between you and the host. Skumdittily keeps the delay as small as it can with tiny packets, a low-delay codec and adaptive buffering, and shows each player an estimate of their delay. What it guarantees is the recording: parts are placed by what each player was hearing, so the take lines up even when the live feel isn't perfect.</p>
+      </details>
+      <details>
+        <summary>Is it peer-to-peer?</summary>
+        <p>There's no Skumdittily server. The host's computer is the hub: everyone connects to it, it mixes the session and sends each player their mix. When a direct route between networks isn't possible, the connection falls back to an encrypted relay, and the app tells you which you're on.</p>
+      </details>
+      <details>
+        <summary>Do I need headphones?</summary>
+        <p>Yes, for playing and recording, so the other players don't leak back into your mic. The one-time latency calibration is the exception: it plays clicks through your speakers for the mic to hear.</p>
+      </details>
+      <details>
+        <summary>Which computers does it run on?</summary>
+        <p>macOS 14.2 or later (one download for Apple silicon and Intel) and Windows 10 or 11. Recording your computer's sound or a single app needs macOS 14.2+ or a recent Windows 10/11 build. Linux isn't supported yet.</p>
+      </details>
+      <details>
+        <summary>What do I need on the host's side?</summary>
+        <p>A reasonably steady connection, ideally wired, since the host sends a mix to every player. Usually no router setup is needed. If you'd like to forward a port anyway, the host listens on UDP 47000 when it's free.</p>
+      </details>
+      <details>
+        <summary>Can we play in the same room without the internet?</summary>
+        <p>Yes. LAN-only mode connects over your local network and doesn't use any outside relays.</p>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>Nothing. Skumdittily is a free tool from LionLeaf.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <div class="wrap">
+    <div class="dl-card reveal">
+      <img class="appicon" src="data:image/png;base64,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" alt="Skumdittily app icon">
+      <h2>Get the band back together.</h2>
+      <p class="lede">Free download. Install it on every player's computer, then send the link.</p>
+      <div class="dl-opts">
+        <a class="dl" href="https://github.com/MisterCode415/skumdittily-releases/releases/latest/download/Skumdittily-macos-universal.dmg">
+          <svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C7 7.2 5.5 8.1 4.7 9.5c-1.7 2.9-.4 7.3 1.2 9.6.8 1.1 1.7 2.4 3 2.4 1.2 0 1.6-.8 3.1-.8s1.8.8 3.1.8c1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.9-1.1-2.9-3.9zM14 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>
+          <div><b>Download for macOS</b><span>Universal .dmg · macOS 14.2+</span></div>
+        </a>
+        <a class="dl" href="https://github.com/MisterCode415/skumdittily-releases/releases/latest/download/Skumdittily-Setup-windows-x64.exe">
+          <svg viewBox="0 0 24 24"><path d="M3 5.5l7.4-1v7.1H3zM11.3 4.4L21 3v8.6h-9.7zM3 12.4h7.4v7.1L3 18.5zM11.3 12.4H21V21l-9.7-1.4z"/></svg>
+          <div><b>Download for Windows</b><span>Installer .exe · Windows 10/11</span></div>
+        </a>
+      </div>
+      <p class="dl-alt">Prefer an MSI for managed installs? <a href="https://github.com/MisterCode415/skumdittily-releases/releases/latest/download/Skumdittily-windows-x64.msi">Get the Windows .msi</a>. <a href="https://github.com/MisterCode415/skumdittily-releases/releases/latest">Release notes and checksums</a>.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="data:image/png;base64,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" alt="">Skumdittily</a>
+    <span class="made">A free tool from <a href="LIONLEAF_URL">LionLeaf</a></span>
+    <span>Made for musicians, built in Rust.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Reveal on scroll
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // Waveform lanes: the same "beat" envelope drives every lane, so transients line up.
+  function rng(seed){ return function(){ seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }; }
+  var canvases = Array.prototype.slice.call(document.querySelectorAll('.lane-wave canvas'));
+  var BAR = 3, GAP = 2, STEP = BAR + GAP, BEAT = 22;
+  var lanes = canvases.map(function(c){
+    var r = rng(+c.dataset.seed * 7919);
+    var seed = +c.dataset.seed;
+    var amps = [];
+    for (var i = 0; i < 2000; i++) {
+      var inBeat = i % BEAT;
+      var env = Math.exp(-inBeat / (seed === 1 ? 9 : 4 + seed));
+      var accent = (Math.floor(i / BEAT) % 4 === 0) ? 1 : 0.72;
+      var body = seed === 1 ? 0.35 + 0.2 * Math.sin(i / 11) : 0.12;
+      var a = Math.min(1, (env * accent * 0.9 + body) * (0.75 + r() * 0.35));
+      if (seed === 3 && Math.floor(i / (BEAT * 8)) % 3 === 2) a *= 0.25; // a player resting
+      amps.push(a);
+    }
+    return {c: c, ctx: c.getContext('2d'), amps: amps, color: c.dataset.color};
+  });
+  function size(){
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    lanes.forEach(function(l){
+      var w = l.c.clientWidth, h = l.c.clientHeight;
+      l.c.width = Math.round(w * dpr); l.c.height = Math.round(h * dpr);
+      l.ctx.setTransform(dpr, 0, 0, dpr, 0, 0); l.w = w; l.h = h;
+    });
+  }
+  function draw(t){
+    var offset = t * 0.018; // px per ms
+    lanes.forEach(function(l){
+      var ctx = l.ctx, w = l.w, h = l.h, mid = h / 2;
+      ctx.clearRect(0, 0, w, h);
+      var head = w * 0.62;
+      var start = Math.floor(offset / STEP), frac = offset % STEP;
+      for (var x = -frac, i = start; x < w; x += STEP, i++) {
+        var a = l.amps[((i % 2000) + 2000) % 2000];
+        var bh = Math.max(2, a * (h - 8));
+        ctx.globalAlpha = x > head ? 0.18 : 0.95;
+        ctx.fillStyle = l.color;
+        ctx.fillRect(x, mid - bh / 2, BAR, bh);
+      }
+      ctx.globalAlpha = 1;
+    });
+  }
+  var clock = document.getElementById('clock');
+  function fmt(ms){ var s = ms / 1000, m = Math.floor(s / 60); s = s - m * 60; return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s.toFixed(3); }
+  size();
+  window.addEventListener('resize', size);
+  var t0 = null;
+  function frame(ts){
+    if (t0 === null) t0 = ts;
+    var t = ts - t0 + 72000;
+    draw(t);
+    clock.textContent = fmt(t - 60000);
+    requestAnimationFrame(frame);
+  }
+  if (reduce) { draw(72000 + 12000); clock.textContent = fmt(24000); }
+  else requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
