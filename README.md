@@ -14,9 +14,9 @@ Get the latest build from [Releases](../../releases/latest):
 | Windows 10/11 (64-bit) installer | `Skumdittily-Setup-windows-x64.exe` |
 | Windows 10/11 (64-bit) MSI | `Skumdittily-windows-x64.msi` |
 
-Builds aren't code-signed yet. On Windows choose **More info > Run anyway**; on
-macOS open **System Settings > Privacy & Security > Open Anyway**. Check
-downloads against `SHA256SUMS.txt` in each release.
+The macOS build is signed and notarized by Apple from v1.2.1 on. The Windows
+builds aren't code-signed yet, so SmartScreen may warn: choose **More info > Run
+anyway**. Check downloads against `SHA256SUMS.txt` in each release.
 
 ## About this repo
 
